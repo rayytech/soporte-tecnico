@@ -1,0 +1,12 @@
+body {
+    background-color: rgba(1, 49, 104, 0.322);
+}
+
+.titulo {
+    color: white
+}
+
+.menu {
+    font-size: 20px;
+    color: rgb(73, 122, 226);
+}
